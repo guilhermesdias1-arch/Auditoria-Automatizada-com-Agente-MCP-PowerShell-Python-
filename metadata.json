@@ -1,0 +1,6 @@
+{
+  "name": "Auditoria Lab — Automação Defensiva com MCP",
+  "description": "Case de portfólio em laboratório de auditoria automatizada de rede e segurança usando servidores MCP customizados em Python e PowerShell, escopo read-only, aprovação humana e trilha de auditoria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
